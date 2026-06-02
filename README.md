@@ -8,3 +8,6 @@ Created to deliver daily updates about the volatility and movement of multiple s
 3) Glue: I dropped duplicates and nullv alues and calculaed the range in the stocks' highest and lowest value. during the day
 4) Lambda: Analyzed the stocks in further detail using simple moving averages, RSI, and ATRs. I aim to create more complex datasets by usng modelling here, and even predictive analysis.
 5) Lambda: I commited these values to Grafana in a JSON format, using Lambda as a datasource.
+
+Some of this code was sourced from StackOverflow: 
+https://stackoverflow.com/questions/38154040/save-dataframe-to-csv-directly-to-s3-python#content
