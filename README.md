@@ -1,5 +1,5 @@
 # experimental-yfinanceupdates
-Details about my first AWS pipeline!
+Details about my first AWS pipeline, the resulting dashboard of which can be viewed at https://aryas-stock-dashboard.duckdns.org/public-dashboards/44b4de999f1445238273b369af6de5a6!
 
 Created to deliver daily updates about the volatility and movement of multiple stocks in a portfolio, I used four Lambda functions and one Glue job, not necessarily in that order: 
 
